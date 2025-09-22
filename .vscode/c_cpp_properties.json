@@ -1,0 +1,102 @@
+//
+// !!! WARNING !!! AUTO-GENERATED FILE!
+// PLEASE DO NOT MODIFY IT AND USE "platformio.ini":
+// https://docs.platformio.org/page/projectconf/section_env_build.html#build-flags
+//
+{
+    "configurations": [
+        {
+            "name": "PlatformIO",
+            "includePath": [
+                "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/include",
+                "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/src",
+                "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/lib/ModbusRTUMaster/src",
+                "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/lib/MCCI_LoRaWAN_LMIC_library/src",
+                "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/lib/Adafruit_NeoPixel",
+                "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/lib/Adafruit_DPS310",
+                "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/lib/Adafruit_Unified_Sensor",
+                "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/lib/Adafruit_BusIO",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/Wire",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/SPI",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/Adafruit_ZeroDMA",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/Adafruit_TinyUSB_Arduino/src",
+                "C:/Users/PeakeJe/.platformio/packages/framework-cmsis/CMSIS/Core/Include",
+                "C:/Users/PeakeJe/.platformio/packages/framework-cmsis-atmel/CMSIS/Device/ATMEL",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/cores/arduino",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/Adafruit_TinyUSB_Arduino/src/arduino",
+                "C:/Users/PeakeJe/.platformio/packages/framework-cmsis/CMSIS/DSP/Include",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/variants/lorawan_m0",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/CI_Tests",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/HID",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/I2S/src",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/SAMD_AnalogCorrection/src",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/SDU/src",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/Servo/src",
+                "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/USBHost/src",
+                ""
+            ],
+            "browse": {
+                "limitSymbolsToIncludedHeaders": true,
+                "path": [
+                    "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/include",
+                    "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/src",
+                    "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/lib/ModbusRTUMaster/src",
+                    "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/lib/MCCI_LoRaWAN_LMIC_library/src",
+                    "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/lib/Adafruit_NeoPixel",
+                    "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/lib/Adafruit_DPS310",
+                    "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/lib/Adafruit_Unified_Sensor",
+                    "D:/Documents/Documents/Platformio/Projects/LoRaWAN-thermostat/lib/Adafruit_BusIO",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/Wire",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/SPI",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/Adafruit_ZeroDMA",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/Adafruit_TinyUSB_Arduino/src",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-cmsis/CMSIS/Core/Include",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-cmsis-atmel/CMSIS/Device/ATMEL",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/cores/arduino",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/Adafruit_TinyUSB_Arduino/src/arduino",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-cmsis/CMSIS/DSP/Include",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/variants/lorawan_m0",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/CI_Tests",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/HID",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/I2S/src",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/SAMD_AnalogCorrection/src",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/SDU/src",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/Servo/src",
+                    "C:/Users/PeakeJe/.platformio/packages/framework-arduino-samd-adafruit/libraries/USBHost/src",
+                    ""
+                ]
+            },
+            "defines": [
+                "PLATFORMIO=60118",
+                "ARDUINO_LWB_M0",
+                "SCION_LWB_M0",
+                "__SAMD21E18A__",
+                "__SAMD21__",
+                "__FPU_PRESENT",
+                "ARM_MATH_CM0",
+                "ENABLE_CACHE",
+                "USE_TINYUSB=0",
+                "ARDUINO=10805",
+                "F_CPU=48000000L",
+                "USBCON",
+                "USB_VID=0x04D8",
+                "USB_PID=0xEB5F",
+                "USB_PRODUCT=\"Scion LoRaWAN Basic M0\"",
+                "USB_MANUFACTURER=\"Scion\"",
+                "ARDUINO_ARCH_SAMD",
+                "USB_CONFIG_POWER=100",
+                "ARDUINO_SAMD_ADAFRUIT",
+                ""
+            ],
+            "cStandard": "gnu11",
+            "cppStandard": "gnu++11",
+            "compilerPath": "C:/Users/PeakeJe/.platformio/packages/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gcc.exe",
+            "compilerArgs": [
+                "-mcpu=cortex-m0",
+                "-mthumb",
+                ""
+            ]
+        }
+    ],
+    "version": 4
+}
